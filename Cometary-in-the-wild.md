@@ -1,0 +1,2 @@
+Here are the various projects that use Cometary:
+- [IndexesStartAtOne](https://github.com/6A/IndexesStartAtOne): Makes all indexing operations in an assembly start at a given index using `Cometary.Core`.
